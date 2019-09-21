@@ -1,4 +1,3 @@
-## APP Introduction
 ![](https://i.imgur.com/J94yIqK.png)
 
 此APP是專門設計給中央學生的計程車叫車和共 乘平台，使用者可以藉由網路連線到此平台，尋找一起搭車的 同學，藉此平分搭車的車費。
