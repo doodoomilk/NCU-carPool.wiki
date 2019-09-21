@@ -1,5 +1,6 @@
 # NCU Carpool
-[APP Introduction](APP Introduction)
+- [APP Introduction](https://github.com/doodoomilk/NCU-carPool/wiki/APP-Introduction)
 
-[Technology in APP](Technology in APP)
+- [APP GUI](https://github.com/doodoomilk/NCU-carPool/wiki/APP-GUI)
 
+- [Technology in APP](https://github.com/doodoomilk/NCU-carPool/wiki/Technology-in-APP)
